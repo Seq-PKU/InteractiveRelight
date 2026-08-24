@@ -1,0 +1,7 @@
+gradio
+numpy<2
+opencv-contrib-python<5
+pillow
+torch
+torchvision
+mediapipe
